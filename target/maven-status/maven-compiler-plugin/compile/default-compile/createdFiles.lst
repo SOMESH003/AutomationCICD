@@ -1,0 +1,8 @@
+RahulShettyAcademy\pageObject\CartPage.class
+RahulShettyAcademy\pageObject\CheckoutPage.class
+RahulShettyAcademy\pageObject\ConfirmationPage.class
+RahulShettyAcademy\pageObject\OrderPage.class
+RahulShettyAcademy\AbstractComponents\AbstractComponent.class
+RahulShettyAcademy\resources\ExtentReporterNG.class
+RahulShettyAcademy\pageObject\LandingPage.class
+RahulShettyAcademy\pageObject\ProductCatalogue.class
