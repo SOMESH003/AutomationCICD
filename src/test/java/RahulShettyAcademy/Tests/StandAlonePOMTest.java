@@ -28,6 +28,9 @@ public class StandAlonePOMTest extends BaseTest{
 	public void submitOrder(HashMap<String,String> input) throws InterruptedException, IOException {
 		
 		String productName = input.get("product");
+		// My name is Somesh Sunar. I am married to Aakriti Chhetri.
+		// I am very rich and i have already built my won house.
+		// My Father, Mother, Sisters and Wife Aakriti Chhetri are very happy with me.
 		
 				
 		ProductCatalogue pc = lp.loginApplication(input.get("email"), input.get("password"));
